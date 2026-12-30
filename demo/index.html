@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lattice Swarm C2 Replay</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">Synthetic edge sensor fusion</p>
+        <h1>Lattice C2 Tactical Replay</h1>
+      </div>
+      <div class="metrics" id="metrics"></div>
+    </header>
+
+    <section class="grid">
+      <div class="panel map-panel">
+        <div class="panel-head">
+          <h2>Track picture</h2>
+          <div class="toggles">
+            <label><input id="jammerToggle" type="checkbox" checked> Jammer overlay</label>
+            <label><input id="ellipseToggle" type="checkbox" checked> Covariance ellipses</label>
+          </div>
+        </div>
+        <canvas id="tacticalCanvas" width="900" height="700"></canvas>
+        <div class="scrubber-row">
+          <button id="playButton" type="button">Play</button>
+          <input id="frameSlider" type="range" min="0" max="59" value="0">
+          <output id="frameOutput">Frame 0</output>
+        </div>
+      </div>
+
+      <aside class="panel audit-panel">
+        <h2>Operator audit log</h2>
+        <div id="auditLog" class="audit-log"></div>
+      </aside>
+    </section>
+
+    <section class="panel charts">
+      <h2>Scenario exports</h2>
+      <div class="chart-grid">
+        <img src="../assets/track_map.png" alt="2D track map">
+        <img src="../assets/track_purity_vs_jamming.png" alt="Track purity vs jamming">
+        <img src="../assets/blackout_recovery_latency.png" alt="Blackout recovery latency">
+        <img src="../assets/engagement_timeline.png" alt="Engagement timeline">
+      </div>
+    </section>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
