@@ -1,5 +1,4 @@
 # lattice-swarm-c2-sim
-# lattice-swarm-c2-sim
 
 Reproducible Python simulation of defense-style edge sensor fusion, decentralized
 track reconciliation, constrained cueing, append-only audit, and browser replay.
